@@ -25,7 +25,7 @@ public class Example01 {
 		System.out.println("------------------------");
 		Iterator itr = entries.iterator();
 		while (itr.hasNext()) {
-			System.out.println(itr.next()); // itr.next == Entry Object [11=Kalpesh]
+			System.out.println("+"+itr.next()); // itr.next == Entry Object [11=Kalpesh]
 		}
 		System.out.println("------------------------");
 

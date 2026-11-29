@@ -95,11 +95,14 @@ public class App {
 
 	public static void main(String[] args) {
 		Student s1 = new Student(14, "Rohan", 89);
-		Student s2 = new Student(45, "Suraj", 75);
+		Student s2 = new Student(14, "Rohan", 89);
 		Student s3 = new Student(14, "Rohan", 89);
 		Student s4 = new Student(45, "Suraj", 75);
 		Student s5 = new Student(54, "Dinesh", 86);
 		Student s6 = new Student(14, "rohan", 89);
+		
+		System.out.println(s2.hashCode());
+		System.out.println(s1.hashCode());
 
 		HashSet<Student> list = new HashSet<>();
 		list.add(s1);
